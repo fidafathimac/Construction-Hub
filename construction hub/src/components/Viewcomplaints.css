@@ -1,0 +1,13 @@
+.View,th,td{
+    border-width: 1px;
+    border-style:solid;
+    border-color:rgb(224, 162, 7);
+    border-collapse: collapse;
+    margin:auto;
+    padding: 20px;
+
+}
+.complaint{
+    text-align: center;
+    color: orange;
+}

@@ -1,0 +1,30 @@
+/* Sidebar.css */
+
+.sidebar {
+    width: 250px;
+    background-color: #ffc107; /* Bootstrap warning color */
+    color: white;
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+    position: sticky;
+    top: 0;
+  }
+  
+  .sidebar h4 {
+    font-weight: bold;
+    margin-bottom: 2rem;
+  }
+  
+  .sidebar .nav-link {
+    color: white;
+    margin-bottom: 0.75rem;
+    transition: background-color 0.2s ease-in-out;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+  }
+  
+  .sidebar .nav-link:hover,
+  .sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+  }
